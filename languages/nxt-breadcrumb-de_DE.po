@@ -1,0 +1,194 @@
+# Copyright (C) 2024 NexTab
+# This file is distributed under the same license as the NXT Breadcrumb plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: NXT Breadcrumb 1.0.0\n"
+"Report-Msgid-Bugs-To: https://nextab.de\n"
+"POT-Creation-Date: 2024-01-01 12:00+0000\n"
+"PO-Revision-Date: 2024-01-01 12:00+0000\n"
+"Last-Translator: NexTab <info@nextab.de>\n"
+"Language-Team: German\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: nxt-breadcrumb.php:45
+msgid "Home"
+msgstr "Startseite"
+
+#: includes/class-nxt-breadcrumb-admin.php:44
+msgid "Breadcrumb Einstellungen"
+msgstr "Breadcrumb Einstellungen"
+
+#: includes/class-nxt-breadcrumb-admin.php:45
+msgid "Breadcrumb"
+msgstr "Breadcrumb"
+
+#: includes/class-nxt-breadcrumb-admin.php:66
+msgid "Allgemeine Einstellungen"
+msgstr "Allgemeine Einstellungen"
+
+#: includes/class-nxt-breadcrumb-admin.php:75
+msgid "Trennzeichen"
+msgstr "Trennzeichen"
+
+#: includes/class-nxt-breadcrumb-admin.php:83
+msgid "Home-Link anzeigen"
+msgstr "Home-Link anzeigen"
+
+#: includes/class-nxt-breadcrumb-admin.php:91
+msgid "Home-Link Bezeichnung"
+msgstr "Home-Link Bezeichnung"
+
+#: includes/class-nxt-breadcrumb-admin.php:99
+msgid "Home-Icon verwenden"
+msgstr "Home-Icon verwenden"
+
+#: includes/class-nxt-breadcrumb-admin.php:107
+msgid "Parent-Elemente anzeigen"
+msgstr "Parent-Elemente anzeigen"
+
+#: includes/class-nxt-breadcrumb-admin.php:115
+msgid "Aktuelle Seite anzeigen"
+msgstr "Aktuelle Seite anzeigen"
+
+#: includes/class-nxt-breadcrumb-admin.php:142
+msgid "Sie haben keine Berechtigung, auf diese Seite zuzugreifen."
+msgstr "Sie haben keine Berechtigung, auf diese Seite zuzugreifen."
+
+#: includes/class-nxt-breadcrumb-admin.php:155
+msgid "Einstellungen gespeichert."
+msgstr "Einstellungen gespeichert."
+
+#: includes/class-nxt-breadcrumb-admin.php:171
+msgid "Wählen Sie das Trennzeichen zwischen den Breadcrumb-Elementen."
+msgstr "Wählen Sie das Trennzeichen zwischen den Breadcrumb-Elementen."
+
+#: includes/class-nxt-breadcrumb-admin.php:179
+msgid "Home-Link im Breadcrumb anzeigen"
+msgstr "Home-Link im Breadcrumb anzeigen"
+
+#: includes/class-nxt-breadcrumb-admin.php:187
+msgid "Text für den Home-Link. Leer lassen für Standard \"Home\"."
+msgstr "Text für den Home-Link. Leer lassen für Standard \"Home\"."
+
+#: includes/class-nxt-breadcrumb-admin.php:195
+msgid "Haus-Symbol anstelle von Text verwenden"
+msgstr "Haus-Symbol anstelle von Text verwenden"
+
+#: includes/class-nxt-breadcrumb-admin.php:196
+msgid "Wenn aktiviert, wird ein Haus-Symbol anstelle des Home-Textes angezeigt."
+msgstr "Wenn aktiviert, wird ein Haus-Symbol anstelle des Home-Textes angezeigt."
+
+#: includes/class-nxt-breadcrumb-admin.php:204
+msgid "Übergeordnete Seiten im Breadcrumb anzeigen"
+msgstr "Übergeordnete Seiten im Breadcrumb anzeigen"
+
+#: includes/class-nxt-breadcrumb-admin.php:212
+msgid "Aktuelle Seite/Beitrag im Breadcrumb anzeigen"
+msgstr "Aktuelle Seite/Beitrag im Breadcrumb anzeigen"
+
+#: includes/class-nxt-breadcrumb-admin.php:220
+msgid "Vorschau"
+msgstr "Vorschau"
+
+#: includes/class-nxt-breadcrumb-admin.php:238
+msgid "Beispiel Kategorie"
+msgstr "Beispiel Kategorie"
+
+#: includes/class-nxt-breadcrumb-admin.php:242
+msgid "Aktuelle Seite"
+msgstr "Aktuelle Seite"
+
+#: includes/class-nxt-breadcrumb-admin.php:250
+msgid "Konfigurieren Sie hier die Anzeige Ihrer Breadcrumb-Navigation."
+msgstr "Konfigurieren Sie hier die Anzeige Ihrer Breadcrumb-Navigation."
+
+#: includes/class-nxt-breadcrumb-admin.php:312
+msgid "Einstellungen"
+msgstr "Einstellungen"
+
+#: includes/class-nxt-breadcrumb-admin.php:124
+msgid "Frontend-CSS laden"
+msgstr "Frontend-CSS laden"
+
+#: includes/class-nxt-breadcrumb-admin.php:267
+#: includes/class-nxt-breadcrumb-admin.php:272
+msgid "Plugin-CSS im Frontend laden"
+msgstr "Plugin-CSS im Frontend laden"
+
+#: includes/class-nxt-breadcrumb-admin.php:274
+msgid "Deaktivieren Sie diese Option, wenn Sie das Styling komplett über Ihr Theme übernehmen möchten."
+msgstr "Deaktivieren Sie diese Option, wenn Sie das Styling komplett über Ihr Theme übernehmen möchten."
+
+#: includes/class-nxt-breadcrumb-admin.php:133
+msgid "Frontend-JavaScript laden"
+msgstr "Frontend-JavaScript laden"
+
+#: includes/class-nxt-breadcrumb-admin.php:290
+#: includes/class-nxt-breadcrumb-admin.php:295
+msgid "Plugin-JavaScript im Frontend laden"
+msgstr "Plugin-JavaScript im Frontend laden"
+
+#: includes/class-nxt-breadcrumb-admin.php:297
+msgid "Aktivieren Sie diese Option nur, wenn zukünftige Frontend-Funktionalitäten JavaScript benötigen."
+msgstr "Aktivieren Sie diese Option nur, wenn zukünftige Frontend-Funktionalitäten JavaScript benötigen."
+
+#: includes/class-nxt-breadcrumb-admin.php:287
+msgid "Frontend-Assets"
+msgstr "Frontend-Assets"
+
+#: includes/class-nxt-breadcrumb-admin.php:288
+#: includes/class-nxt-breadcrumb-admin.php:380
+msgid "Hier können Sie global festlegen, welche Plugin-Dateien im Frontend geladen werden sollen. Diese Einstellungen können per Shortcode überschrieben werden."
+msgstr "Hier können Sie global festlegen, welche Plugin-Dateien im Frontend geladen werden sollen. Diese Einstellungen können per Shortcode überschrieben werden."
+
+#: includes/class-nxt-breadcrumb-admin.php:132
+#: includes/class-nxt-breadcrumb-admin.php:293
+msgid "CSS-Dateien laden"
+msgstr "CSS-Dateien laden"
+
+#: includes/class-nxt-breadcrumb-admin.php:141
+#: includes/class-nxt-breadcrumb-admin.php:311
+msgid "JavaScript-Dateien laden"
+msgstr "JavaScript-Dateien laden"
+
+#: includes/class-nxt-breadcrumb-admin.php:301
+msgid "Wichtig:"
+msgstr "Wichtig:"
+
+#: includes/class-nxt-breadcrumb-admin.php:302
+msgid "Deaktivieren Sie diese Option, um alle Plugin-Styles global zu deaktivieren. Sie können dann das Styling komplett über Ihr Theme übernehmen."
+msgstr "Deaktivieren Sie diese Option, um alle Plugin-Styles global zu deaktivieren. Sie können dann das Styling komplett über Ihr Theme übernehmen."
+
+#: includes/class-nxt-breadcrumb-admin.php:304
+#: includes/class-nxt-breadcrumb-admin.php:321
+msgid "Shortcode-Override:"
+msgstr "Shortcode-Override:"
+
+#: includes/class-nxt-breadcrumb-admin.php:150
+#: includes/class-nxt-breadcrumb-admin.php:342
+msgid "Debug-Modus aktivieren"
+msgstr "Debug-Modus aktivieren"
+
+#: includes/class-nxt-breadcrumb-frontend.php:102
+msgid "Breadcrumb"
+msgstr "Breadcrumb"
+
+#: includes/class-nxt-breadcrumb-frontend.php:283
+msgid "Blog"
+msgstr "Blog"
+
+#: includes/class-nxt-breadcrumb-frontend.php:306
+msgid "Suchergebnisse für: %s"
+msgstr "Suchergebnisse für: %s"
+
+#: includes/class-nxt-breadcrumb-frontend.php:310
+msgid "Seite nicht gefunden"
+msgstr "Seite nicht gefunden"
+
+#: templates/breadcrumb.php:19
+msgid "Breadcrumb"
+msgstr "Breadcrumb"

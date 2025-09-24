@@ -1,0 +1,144 @@
+/**
+ * Admin styles for NXT Breadcrumb
+ */
+.nxt-breadcrumb-preview {
+	margin-top: 2rem;
+	padding: 1.5rem;
+	background: #f8f9fa;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+}
+
+.nxt-breadcrumb-preview h3 {
+	margin-top: 0;
+	margin-bottom: 1rem;
+	font-size: 1.1em;
+	color: #333;
+}
+
+.breadcrumb-preview-container {
+	background: #fff;
+	padding: 1rem;
+	border: 1px solid #e0e0e0;
+	border-radius: 3px;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.nxt-breadcrumb-preview-output {
+	font-size: 14px;
+	line-height: 1.5;
+	color: #555;
+}
+
+.nxt-breadcrumb-preview-output a {
+	color: #0073aa;
+	text-decoration: none;
+}
+
+.nxt-breadcrumb-preview-output a:hover {
+	text-decoration: underline;
+}
+
+.nxt-breadcrumb-preview-output .breadcrumb-current {
+	color: #333;
+	font-weight: 500;
+}
+
+.nxt-breadcrumb-preview-output .breadcrumb-home-icon {
+	font-size: 16px;
+	vertical-align: middle;
+}
+
+.form-table th {
+	width: 200px;
+	font-weight: 600;
+}
+
+.form-table td .description {
+	font-style: italic;
+	color: #666;
+	margin-top: 0.5rem;
+}
+
+.form-table select,
+.form-table input[type="text"] {
+	transition: border-color 0.15s ease-in-out;
+}
+
+.form-table select:focus,
+.form-table input[type="text"]:focus {
+	border-color: #0073aa;
+	box-shadow: 0 0 0 1px #0073aa;
+}
+
+.form-table fieldset label {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	font-weight: normal;
+}
+
+.form-table fieldset input[type="checkbox"] {
+	margin: 0;
+}
+
+/* Asset section styling */
+h2 + p {
+	font-style: italic;
+	color: #666;
+	margin-bottom: 1rem;
+}
+
+.form-table .description strong {
+	color: #d63638;
+}
+
+.form-table .description code {
+	background: #f1f1f1;
+	padding: 2px 6px;
+	border-radius: 3px;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 0.9em;
+}
+
+/* Debug section styling */
+.form-table .description .button-small {
+	margin-right: 5px;
+	margin-top: 5px;
+}
+
+.form-table .description small {
+	color: #666;
+	font-style: italic;
+}
+
+.notice.notice-success {
+	border-left-color: #46b450;
+}
+
+@media (max-width: 768px) {
+	.nxt-breadcrumb-preview {
+		margin-left: -1rem;
+		margin-right: -1rem;
+		border-left: none;
+		border-right: none;
+		border-radius: 0;
+	}
+	
+	.form-table th,
+	.form-table td {
+		display: block;
+		width: 100%;
+		padding: 0.5rem 0;
+	}
+	
+	.form-table th {
+		border-bottom: none;
+		font-weight: 600;
+	}
+	
+	.form-table td {
+		border-top: none;
+		padding-bottom: 1rem;
+	}
+}
