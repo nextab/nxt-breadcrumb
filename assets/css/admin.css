@@ -116,6 +116,40 @@ h2 + p {
 	border-left-color: #46b450;
 }
 
+.nxt-breadcrumb-image-upload {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+}
+
+.nxt-breadcrumb-image-upload .button {
+	width: fit-content;
+}
+
+.nxt-breadcrumb-image-upload .nxt-image-preview {
+	margin-top: 0.5rem;
+}
+
+.nxt-breadcrumb-image-upload .nxt-image-preview img {
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	padding: 4px;
+	background: #fff;
+	max-width: 150px;
+	height: auto;
+}
+
+.nxt-breadcrumb-image-upload .nxt-remove-image-button {
+	background: #dc3232;
+	border-color: #ba2323;
+	color: #fff;
+}
+
+.nxt-breadcrumb-image-upload .nxt-remove-image-button:hover {
+	background: #ba2323;
+	border-color: #a02222;
+}
+
 @media (max-width: 768px) {
 	.nxt-breadcrumb-preview {
 		margin-left: -1rem;

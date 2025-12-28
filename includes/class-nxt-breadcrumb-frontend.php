@@ -199,7 +199,16 @@ class NXT_Breadcrumb_Frontend {
 		$home_url = $this->get_home_url();
 		
 		if ($settings['use_home_icon']) {
-			$title = '<span class="nxt-breadcrumb-home-icon">🏠</span>';
+			if (!empty($settings['home_icon_image']) && is_numeric($settings['home_icon_image'])) {
+				$image_url = wp_get_attachment_image_url($settings['home_icon_image'], 'thumbnail');
+				if ($image_url) {
+					$title = '<span class="nxt-breadcrumb-home-icon"><img src="' . esc_url($image_url) . '" alt="' . esc_attr__('Home', 'nxt-breadcrumb') . '" /></span>';
+				} else {
+					$title = '<span class="nxt-breadcrumb-home-icon"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M240-200h120v-240h240v240h120v-360L480-740 240-560v360Zm-80 80v-480l320-240 320 240v480H520v-240h-80v240H160Zm320-350Z"/></svg></span>';
+				}
+			} else {
+				$title = '<span class="nxt-breadcrumb-home-icon"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M240-200h120v-240h240v240h120v-360L480-740 240-560v360Zm-80 80v-480l320-240 320 240v480H520v-240h-80v240H160Zm320-350Z"/></svg></span>';
+			}
 		} else {
 			$title = !empty($settings['home_label']) ? esc_html($settings['home_label']) : __('Home', 'nxt-breadcrumb');
 		}

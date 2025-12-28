@@ -31,6 +31,10 @@
 			// Toggle home label field based on icon setting
 			$(document).on('change', 'input[name="nxt_breadcrumb_settings[use_home_icon]"]', this.toggleHomeLabelField.bind(this));
 			
+			// Media uploader events
+			$(document).on('click', '.nxt-upload-image-button', this.openMediaUploader.bind(this));
+			$(document).on('click', '.nxt-remove-image-button', this.removeImage.bind(this));
+			
 			// Initialize state
 			this.toggleHomeLabelField();
 		},
@@ -101,6 +105,61 @@
 			} else {
 				homeLabelRow.show();
 			}
+		},
+		
+		/**
+		 * Open WordPress Media Uploader
+		 */
+		openMediaUploader: function(e) {
+			e.preventDefault();
+			
+			const button = $(e.currentTarget);
+			const targetId = button.data('target');
+			const $wrapper = button.closest('.nxt-breadcrumb-image-upload');
+			const $input = $wrapper.find('#' + targetId);
+			const $preview = $wrapper.find('.nxt-image-preview');
+			const $removeButton = $wrapper.find('.nxt-remove-image-button');
+			
+			const mediaUploader = wp.media({
+				title: 'Home-Icon auswählen',
+				button: {
+					text: 'Auswählen'
+				},
+				multiple: false,
+				library: {
+					type: 'image'
+				}
+			});
+			
+			mediaUploader.on('select', function() {
+				const attachment = mediaUploader.state().get('selection').first().toJSON();
+				
+				$input.val(attachment.id);
+				
+				const imgUrl = attachment.sizes.thumbnail ? attachment.sizes.thumbnail.url : attachment.url;
+				$preview.html('<img src="' + imgUrl + '" style="max-width: 150px; height: auto; display: block;" />');
+				
+				$removeButton.show();
+			});
+			
+			mediaUploader.open();
+		},
+		
+		/**
+		 * Remove selected image
+		 */
+		removeImage: function(e) {
+			e.preventDefault();
+			
+			const button = $(e.currentTarget);
+			const targetId = button.data('target');
+			const $wrapper = button.closest('.nxt-breadcrumb-image-upload');
+			const $input = $wrapper.find('#' + targetId);
+			const $preview = $wrapper.find('.nxt-image-preview');
+			
+			$input.val('');
+			$preview.html('');
+			button.hide();
 		},
 		
 		/**

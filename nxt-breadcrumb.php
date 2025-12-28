@@ -57,6 +57,11 @@ class NXT_Breadcrumb {
 	public $polylang;
 	
 	/**
+	 * Block instance
+	 */
+	public $block;
+	
+	/**
 	 * Get plugin instance
 	 */
 	public static function get_instance() {
@@ -83,6 +88,7 @@ class NXT_Breadcrumb {
 		require_once NXT_BREADCRUMB_PLUGIN_DIR . 'includes/class-nxt-breadcrumb-admin.php';
 		require_once NXT_BREADCRUMB_PLUGIN_DIR . 'includes/class-nxt-breadcrumb-frontend.php';
 		require_once NXT_BREADCRUMB_PLUGIN_DIR . 'includes/class-nxt-breadcrumb-polylang.php';
+		require_once NXT_BREADCRUMB_PLUGIN_DIR . 'includes/class-nxt-breadcrumb-block.php';
 		require_once NXT_BREADCRUMB_PLUGIN_DIR . 'includes/functions.php';
 	}
 	
@@ -103,6 +109,7 @@ class NXT_Breadcrumb {
 		$this->admin = new NXT_Breadcrumb_Admin($this->settings);
 		$this->frontend = new NXT_Breadcrumb_Frontend($this->settings);
 		$this->polylang = new NXT_Breadcrumb_Polylang($this->settings);
+		$this->block = new NXT_Breadcrumb_Block($this->settings);
 		
 		// Set polylang reference in frontend
 		$this->frontend->set_polylang($this->polylang);
@@ -128,8 +135,9 @@ class NXT_Breadcrumb {
 			'separator' => '»',
 			'show_home' => true,
 			'show_parents' => true,
-			'home_label' => 'Home', // Fixed: No translation during activation
+			'home_label' => 'Home',
 			'use_home_icon' => false,
+			'home_icon_image' => '',
 			'show_current' => true,
 			'load_frontend_css' => true,
 			'load_frontend_js' => false,

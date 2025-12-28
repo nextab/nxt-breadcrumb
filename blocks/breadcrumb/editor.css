@@ -1,0 +1,81 @@
+/**
+ * NXT Breadcrumb - Block Editor Styles
+ */
+
+.nxt-breadcrumb-block-editor {
+	position: relative;
+}
+
+/* Placeholder styling */
+.nxt-breadcrumb-block-editor .components-placeholder {
+	min-height: 48px;
+	background: #f8f9fa;
+	border: 1px dashed #ccc;
+	border-radius: 4px;
+}
+
+.nxt-breadcrumb-block-editor .components-placeholder__label {
+	font-weight: 500;
+}
+
+/* Preview wrapper */
+.nxt-breadcrumb-block-editor .components-disabled {
+	pointer-events: none;
+	opacity: 0.9;
+}
+
+/* Selected state indicator */
+.wp-block-nxt-breadcrumb.is-selected .nxt-breadcrumb {
+	outline: 2px solid var(--wp-admin-theme-color, #007cba);
+	outline-offset: 2px;
+	border-radius: 2px;
+}
+
+/* Inherit frontend styles in editor */
+.nxt-breadcrumb-block-editor .nxt-breadcrumb {
+	padding: 0.5em 0;
+}
+
+.nxt-breadcrumb-block-editor .nxt-breadcrumb-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.25em;
+	align-items: center;
+}
+
+.nxt-breadcrumb-block-editor .nxt-breadcrumb-item {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5em;
+}
+
+.nxt-breadcrumb-block-editor .nxt-breadcrumb-separator {
+	color: #666;
+	margin: 0 0.25em;
+}
+
+.nxt-breadcrumb-block-editor .nxt-breadcrumb-current span {
+	color: #666;
+}
+
+/* Home icon styling */
+.nxt-breadcrumb-block-editor .nxt-breadcrumb-home-icon {
+	display: inline-flex;
+	align-items: center;
+}
+
+.nxt-breadcrumb-block-editor .nxt-breadcrumb-home-icon svg {
+	width: 1.2em;
+	height: 1.2em;
+	fill: currentColor;
+}
+
+.nxt-breadcrumb-block-editor .nxt-breadcrumb-home-icon img {
+	width: 1.2em;
+	height: 1.2em;
+	object-fit: contain;
+}
+

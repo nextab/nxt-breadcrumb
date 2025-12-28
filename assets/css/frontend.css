@@ -60,7 +60,20 @@
 .nxt-breadcrumb .nxt-breadcrumb-home-icon {
 	font-size: 1.1em;
 	vertical-align: middle;
-	display: inline-block;
+	display: inline-flex;
+	align-items: center;
+	line-height: 1;
+}
+
+.nxt-breadcrumb .nxt-breadcrumb-home-icon img {
+	max-height: 1.5em;
+	width: auto;
+	display: block;
+}
+
+.nxt-breadcrumb .nxt-breadcrumb-home-icon svg {
+	display: block;
+	fill: currentColor;
 }
 
 @media (prefers-color-scheme: dark) {

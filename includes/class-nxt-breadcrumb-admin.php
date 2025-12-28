@@ -162,6 +162,8 @@ class NXT_Breadcrumb_Admin {
 			return;
 		}
 		
+		wp_enqueue_media();
+		
 		wp_enqueue_style(
 			'nxt-breadcrumb-admin',
 			NXT_BREADCRUMB_PLUGIN_URL . 'assets/css/admin.css',
@@ -172,7 +174,7 @@ class NXT_Breadcrumb_Admin {
 		wp_enqueue_script(
 			'nxt-breadcrumb-admin',
 			NXT_BREADCRUMB_PLUGIN_URL . 'assets/js/admin.js',
-			array(),
+			array('jquery'),
 			NXT_BREADCRUMB_VERSION,
 			true
 		);
@@ -195,6 +197,7 @@ class NXT_Breadcrumb_Admin {
 			$new_settings['show_home'] = isset($_POST['nxt_breadcrumb_settings']['show_home']);
 			$new_settings['home_label'] = sanitize_text_field($_POST['nxt_breadcrumb_settings']['home_label'] ?? 'Home');
 			$new_settings['use_home_icon'] = isset($_POST['nxt_breadcrumb_settings']['use_home_icon']);
+			$new_settings['home_icon_image'] = absint($_POST['nxt_breadcrumb_settings']['home_icon_image'] ?? 0);
 			$new_settings['show_parents'] = isset($_POST['nxt_breadcrumb_settings']['show_parents']);
 			$new_settings['show_current'] = isset($_POST['nxt_breadcrumb_settings']['show_current']);
 			$new_settings['load_frontend_css'] = isset($_POST['nxt_breadcrumb_settings']['load_frontend_css']);
@@ -267,6 +270,33 @@ class NXT_Breadcrumb_Admin {
 									</label>
 									<p class="description"><?php _e('Wenn aktiviert, wird ein Haus-Symbol anstelle des Home-Textes angezeigt.', 'nxt-breadcrumb'); ?></p>
 								</fieldset>
+							</td>
+						</tr>
+						
+						<tr>
+							<th scope="row">
+								<label for="home_icon_image"><?php _e('Eigenes Home-Icon', 'nxt-breadcrumb'); ?></label>
+							</th>
+							<td>
+								<?php
+								$image_id = $current_settings['home_icon_image'];
+								$image_url = $image_id ? wp_get_attachment_image_url($image_id, 'thumbnail') : '';
+								?>
+								<div class="nxt-breadcrumb-image-upload">
+									<input type="hidden" name="nxt_breadcrumb_settings[home_icon_image]" id="home_icon_image" value="<?php echo esc_attr($image_id); ?>" />
+									<button type="button" class="button nxt-upload-image-button" data-target="home_icon_image">
+										<?php _e('Bild auswählen', 'nxt-breadcrumb'); ?>
+									</button>
+									<button type="button" class="button nxt-remove-image-button" data-target="home_icon_image" <?php echo !$image_id ? 'style="display:none;"' : ''; ?>>
+										<?php _e('Bild entfernen', 'nxt-breadcrumb'); ?>
+									</button>
+									<div class="nxt-image-preview" style="margin-top: 10px;">
+										<?php if ($image_url): ?>
+											<img src="<?php echo esc_url($image_url); ?>" style="max-width: 150px; height: auto; display: block;" />
+										<?php endif; ?>
+									</div>
+								</div>
+								<p class="description"><?php _e('Wählen Sie ein eigenes Bild aus der Mediathek für das Home-Icon. Wird nur verwendet, wenn "Home-Icon verwenden" aktiviert ist.', 'nxt-breadcrumb'); ?></p>
 							</td>
 						</tr>
 						
@@ -385,7 +415,16 @@ class NXT_Breadcrumb_Admin {
 		
 		if ($settings['show_home']) {
 			if ($settings['use_home_icon']) {
-				$preview_items[] = '<span class="breadcrumb-home-icon">🏠</span>';
+				if (!empty($settings['home_icon_image']) && is_numeric($settings['home_icon_image'])) {
+					$image_url = wp_get_attachment_image_url($settings['home_icon_image'], 'thumbnail');
+					if ($image_url) {
+						$preview_items[] = '<span class="breadcrumb-home-icon"><img src="' . esc_url($image_url) . '" alt="Home" style="max-height: 1.5em; width: auto; vertical-align: middle;" /></span>';
+					} else {
+						$preview_items[] = '<span class="breadcrumb-home-icon">🏠</span>';
+					}
+				} else {
+					$preview_items[] = '<span class="breadcrumb-home-icon">🏠</span>';
+				}
 			} else {
 				$home_label = !empty($settings['home_label']) ? $settings['home_label'] : __('Home', 'nxt-breadcrumb');
 				$preview_items[] = '<a href="#">' . esc_html($home_label) . '</a>';

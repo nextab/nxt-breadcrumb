@@ -1,0 +1,57 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "nxt/breadcrumb",
+	"version": "1.0.0",
+	"title": "Breadcrumb",
+	"category": "widgets",
+	"icon": "carrot",
+	"description": "Zeigt eine Breadcrumb-Navigation für die aktuelle Seite an.",
+	"keywords": ["breadcrumb", "navigation", "pfad", "brotkrumen"],
+	"textdomain": "nxt-breadcrumb",
+	"attributes": {
+		"separator": {
+			"type": "string",
+			"default": ""
+		},
+		"showHome": {
+			"type": "boolean",
+			"default": true
+		},
+		"showParents": {
+			"type": "boolean",
+			"default": true
+		},
+		"showCurrent": {
+			"type": "boolean",
+			"default": true
+		},
+		"homeLabel": {
+			"type": "string",
+			"default": ""
+		},
+		"useHomeIcon": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": ["wide", "full"],
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true
+		},
+		"color": {
+			"text": true,
+			"background": true,
+			"link": true
+		}
+	},
+	"render": "file:./render.php"
+}
+

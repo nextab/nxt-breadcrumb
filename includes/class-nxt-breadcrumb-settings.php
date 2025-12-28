@@ -24,6 +24,7 @@ class NXT_Breadcrumb_Settings {
 		'show_parents' => true,
 		'home_label' => 'Home',
 		'use_home_icon' => false,
+		'home_icon_image' => '',
 		'show_current' => true,
 		'load_frontend_css' => true,
 		'load_frontend_js' => false,
@@ -124,6 +125,9 @@ class NXT_Breadcrumb_Settings {
 		
 		// Home label
 		$sanitized['home_label'] = isset($settings['home_label']) ? sanitize_text_field($settings['home_label']) : $this->defaults['home_label'];
+		
+		// Home icon image
+		$sanitized['home_icon_image'] = isset($settings['home_icon_image']) ? absint($settings['home_icon_image']) : $this->defaults['home_icon_image'];
 		
 		return $sanitized;
 	}
